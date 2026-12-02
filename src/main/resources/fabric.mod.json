@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "apex",
+  "version": "${version}",
+  "name": "Apex",
+  "description": "Hard player progression: six attributes, a task for every level, Flows at level 50 and a Blue Lock style Aura at level 100.",
+  "authors": ["you"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.apex.fabric.ApexMod"],
+    "client": ["com.apex.fabric.client.ApexClient"]
+  },
+  "mixins": ["apex.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*",
+    "minecraft": "1.16.x",
+    "java": ">=8"
+  }
+}

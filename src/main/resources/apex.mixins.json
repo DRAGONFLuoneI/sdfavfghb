@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.apex.fabric.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "LivingEntityMixin",
+    "ServerPlayerEntityMixin",
+    "CraftingResultSlotMixin",
+    "PersistentProjectileEntityMixin",
+    "FishingBobberEntityMixin",
+    "EnchantmentScreenHandlerMixin",
+    "BlockItemMixin"
+  ],
+  "client": [
+    "PlayerEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
